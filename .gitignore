@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large documents (not needed for deployment)
+*.pdf
+*.docx
+*.xlsx
+*.csv
+
+# Export files
+orgengine_export.json

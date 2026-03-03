@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organizational Engineering Engine</title>
+  <meta name="description"
+    content="Analytical engine for process-based organizational design using APQC L3 and Hay Method job evaluation" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <script type="module" crossorigin src="/processownershipengine/assets/index-si_Bu7pr.js"></script>
+  <link rel="stylesheet" crossorigin href="/processownershipengine/assets/index-Bn3obWHf.css">
+</head>
+
+<body>
+  <div id="app">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">⚙️</span>
+          <div class="logo-text">
+            <h1>OrgEngine</h1>
+            <span class="logo-sub">Organizational Engineering</span>
+          </div>
+        </div>
+      </div>
+      <nav id="main-nav" class="nav"></nav>
+      <div class="sidebar-footer" style="gap:8px">
+        <div style="font-size:0.6rem;color:var(--text-muted);letter-spacing:0.5px;text-transform:uppercase;width:100%">
+          📥 Unduh Laporan</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;width:100%">
+          <button id="btn-export-pdf" class="btn btn-outline btn-sm" title="Export PDF Summary Report"
+            style="font-size:0.65rem;padding:6px 2px">
+            📄 PDF
+          </button>
+          <button id="btn-export-ownership-xlsx" class="btn btn-outline btn-sm"
+            title="Download Process Ownership Matrix (XLSX)"
+            style="font-size:0.65rem;padding:6px 2px;border-color:rgba(34,197,94,0.3);color:#4ade80">
+            📋 Ownership
+          </button>
+          <button id="btn-export-scoring-xlsx" class="btn btn-outline btn-sm"
+            title="Download Scoring Matrix per Subdit (XLSX)"
+            style="font-size:0.65rem;padding:6px 2px;border-color:rgba(139,92,246,0.3);color:#c4b5fd">
+            📝 Scoring
+          </button>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%">
+          <button id="btn-import-data" class="btn btn-outline btn-sm" title="Import JSON Data"
+            style="font-size:0.65rem;padding:6px 2px">
+            📥 Import JSON
+          </button>
+          <button id="btn-export-data" class="btn btn-outline btn-sm" title="Export JSON Data"
+            style="font-size:0.65rem;padding:6px 2px">
+            📤 Export JSON
+          </button>
+        </div>
+      </div>
+    </aside>
+    <main id="content" class="content">
+      <div id="module-container" class="module-container"></div>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <input type="file" id="file-import" accept=".json" style="display:none" />
+</body>
+
+</html>
